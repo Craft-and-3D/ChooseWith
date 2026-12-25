@@ -1,4 +1,4 @@
-# Choose With stats — 2026-12-24
+# Choose With stats — 2026-12-25
 
 | | |
 |---|---|
@@ -23,7 +23,7 @@ Before 1.2.0, Homebrew installs and direct downloads share one file, so they're 
 
 ## Last 14 days
 
-Repo page views: 4 (1 unique visitors)
+Repo page views: 5 (2 unique visitors)
 
 | Referring site | Views | Unique |
 |---|---|---|
