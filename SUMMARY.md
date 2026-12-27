@@ -1,10 +1,10 @@
-# Choose With stats — 2026-12-26
+# Choose With stats — 2026-12-27
 
 | | |
 |---|---|
-| Downloads, all releases | **51** |
+| Downloads, all releases | **52** |
 | · direct (website / GitHub) | 17 |
-| · Homebrew | 34 |
+| · Homebrew | 35 |
 | Stars · forks · watchers | 1 · 0 · 0 |
 
 Homebrew's official list needs 75 stars, or 30 forks or watchers.
@@ -13,7 +13,7 @@ Homebrew's official list needs 75 stars, or 30 forks or watchers.
 
 | Release | Direct | Homebrew |
 |---|---|---|
-| v1.3.1 | 3 | 31 |
+| v1.3.1 | 3 | 32 |
 | v1.3.0 | 3 | 2 |
 | v1.2.0 | 3 | 1 |
 | v1.1.0 | 4 | 0 |
